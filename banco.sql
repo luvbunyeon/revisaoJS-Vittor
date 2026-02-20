@@ -1,0 +1,80 @@
+/*CREATE DATABASE ESCOLA; */
+
+/*CREATE TABLE ALUNOS (
+	ID INT PRIMARY KEY AUTO_INCREMENT,
+	NOME VARCHAR(120) NOT NULL
+
+
+/*SELECT ID, NOME FROM ALUNOS LIMIT 10*/
+/*INSERT INTO ALUNOS (NOME) 
+VALUES('SANA'),('MINA'),('MOMO')*/
+
+/*SELECT NOME FROM alunos WHERE ID = 1;*/
+ 
+ /*SELECT ID, NOME FROM alunos ORDER BY NOME ASC;*/
+ 
+ /*SELECT ID, NOME FROM alunos ORDER BY NOME DESC;*/
+ 
+ /*SELECT COUNT(*) AS TOTAL_ALUNOS FROM alunos;*/
+ 
+ /*SELECT * FROM alunos WHERE NOME LIKE "M%";*/
+  /*SELECT * FROM alunos WHERE NOME LIKE "%O";*/
+  
+   /*SELECT * FROM alunos WHERE NOME LIKE "%OR%";*/
+   
+   /*INSERT INTO alunos (NOME) VALUES ('SANA')*/
+   
+   /*SELECT DISTINCT NOME FROM alunos*/
+   
+  /*SELECT NOME, COUNT(*) AS TOTAL FROM ALUNOS
+   GROUP BY NOME
+   ORDER BY TOTAL DESC;*/
+   
+   /*CREATE TABLE CURSOS(
+	ID INT AUTO_INCREMENT PRIMARY KEY,
+	NOME_CURSO VARCHAR(120) NOT NULL
+);*/
+
+/*CREATE TABLE MATRICULAS(
+ ID INT AUTO_INCREMENT PRIMARY KEY,
+ ALUNO_ID INT,
+ CURSO_iD INT,
+ 
+ FOREIGN KEY (ALUNO_ID) REFERENCES alunos(id),
+ FOREIGN KEY (CURSO_ID) REFERENCES cursos(id)
+ );
+	*/
+	
+	
+/*SELECT * FROM cursos;*/
+
+
+/*INSERT INTO cursos (nome_Curso) VALUES
+('Informatica'),
+('Administração'),
+('Mecânica'),
+('Eletrotécnica');*/	
+
+
+/*INSERT INTO matriculas (ALUNO_ID, CURSO_ID) VALUES
+(1,1),
+(2,1),
+(3,2),
+(1,2);
+
+*/
+
+
+/*SELECT 
+    alunos.nome AS ALUNO,
+    cursos.NOME_CURSO AS CURSO
+    
+    SELECT * FROM matriculas
+INNER JOIN alunos ON MATRICULAS.ALUNO_ID = alunos.ID
+INNER JOIN cursos ON matriculas.CURSO_ID = cursos.ID;*/
+
+
+
+/*DELETE FROM alunos WHERE ID = 4;*/
+
+/*DELETE FROM alunos 
